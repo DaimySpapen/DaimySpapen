@@ -21,9 +21,9 @@ I am also the founder of Frisson, an upcoming audio platform for ASMR and audio 
 
 ## stats
 
-![GitHub Stats](https://kayan-github-profile-projects-featu.vercel.app//api?username=DaimySpapen&show_icons=true&theme=dracula&hide_border=true&bg_color=0d1117)
+![GitHub Stats](https://gh.kayanshah.com/pin/api?username=DaimySpapen&show_icons=true&theme=dracula&hide_border=true&bg_color=0d1117)
 
-![Top Languages](https://kayan-github-profile-projects-featu.vercel.app/api/top-langs/?username=DaimySpapen&layout=compact&theme=dracula&hide_border=true&bg_color=0d1117)
+![Top Languages](https://gh.kayanshah.com/pin/api/top-langs?username=DaimySpapen&layout=compact&theme=dracula&hide_border=true&bg_color=0d1117)
 
 ![Snake animation](https://raw.githubusercontent.com/DaimySpapen/DaimySpapen/output/github-contribution-grid-snake-dark.svg)
 
